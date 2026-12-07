@@ -1,6 +1,6 @@
 services:
   falkordb:
-    image: falkordb/falkordb:6.0.4@sha256:bef8acb1d8ed9ff8d2ea251767e75c6c05cfa759f7c6bc7e1c122f27d0ea4d7f
+    image: falkordb/falkordb:6.2.1@sha256:56160275dcd432daf441e761873c0747016ae222d9be4218433f5d009bf02079
     ports:
       - "6380:6379"   # graph (RESP) on host port 6380: 6379 is often taken by a local Redis
       - "3000:3000"   # FalkorDB Browser
